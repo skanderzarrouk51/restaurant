@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Amiri', serif; }
+    .hero {
+      background: url('images/hero-dish.jpg') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+    .hero div {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 { font-size: 4rem; }
+    .menu-item img { height: 200px; object-fit: cover; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Continentale flavor</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Continentale flavor</h1>
+      <p class="lead">The best Tunisian flavors</p>
+      <a href="#menu" class="btn btn-primary btn-lg">See The Menu</a>
+    </div>
+  </section>
+
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Menu</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card menu-item">
+            <img src="images/menu-couscous.jpg" class="card-img-top" alt="Couscous">
+            <div class="card-body">
+              <h5 class="card-title">Couscous</h5>
+              <p class="card-text">Fluffy semolina couscous with a mix of vegetables and tender meat, seasoned with traditional spices.</p>
+              <p class="fw-bold">13$</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-item">
+            <img src="images/menu-brik.jpg" class="card-img-top" alt="Brik">
+            <div class="card-body">
+              <h5 class="card-title">Brik</h5>
+              <p class="card-text">Crispy pastry filled with egg, tuna, and capers, a beloved Tunisian snack.</p>
+              <p class="fw-bold">4$</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-item">
+            <img src="images/menu-lablabi.jpg" class="card-img-top" alt="Lablabi">
+            <div class="card-body">
+              <h5 class="card-title">Lablabi</h5>
+              <p class="card-text">Hearty chickpea soup with garlic, olive oil, and cumin, perfect for a comforting meal.</p>
+              <p class="fw-bold">7$</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="images/about-restaurant.jpg" class="img-fluid rounded" alt="About Us">
+        </div>
+        <div class="col-md-6">
+          <h2>About Us</h2>
+          <p>
+            At Continentale flavor, we specialize in authentic Tunisian cuisine. Our chefs
+            bring traditional flavors to life with fresh ingredients and love for every dish.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light py-3 text-center">
+    <p>&copy; 2025 Continentale flavor | Follow us on
+      <a href="#" class="text-light ms-2"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="text-light ms-2"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="text-light ms-2"><i class="fab fa-instagram"></i></a>
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
